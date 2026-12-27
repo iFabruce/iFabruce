@@ -1,14 +1,11 @@
-### Hi there 👋, I'm Bruce
-#### I'm a fullstack developper
-![I'm a fullstack developper](https://arturssmirnovs.github.io/github-profile-readme-generator/images/banner.png)
+# Salut, moi c’est Bruce 👋
 
+Développeur full stack, je travaille avec React, Node.js et PHP.
 
-Skills: REACT / NODE / PHP
+## Projet à découvrir
 
-- 🔭 I’m currently working on this page. 
+### [Lumen TV](https://github.com/iFabruce/lumen-tv)
 
+Un lecteur IPTV open source pour les comptes Xtream Codes, disponible sur Windows, Android TV, téléphone et navigateur.
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/iFabruce)  
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=iFabruce)  
-
+[Découvrir Lumen TV →](https://github.com/iFabruce/lumen-tv)
