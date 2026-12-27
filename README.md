@@ -1,11 +1,11 @@
-# Salut, moi c’est Bruce 👋
+# Hi, I'm Bruce 👋
 
-Développeur full stack, je travaille avec React, Node.js et PHP.
+I'm a full-stack developer working with React, Node.js, and PHP.
 
-## Projet à découvrir
+## Featured project
 
 ### [Lumen TV](https://github.com/iFabruce/lumen-tv)
 
-Un lecteur IPTV open source pour les comptes Xtream Codes, disponible sur Windows, Android TV, téléphone et navigateur.
+An open-source IPTV player for Xtream Codes accounts, available on Windows, Android TV, phones, and browsers.
 
-[Découvrir Lumen TV →](https://github.com/iFabruce/lumen-tv)
+[Discover Lumen TV →](https://github.com/iFabruce/lumen-tv)
